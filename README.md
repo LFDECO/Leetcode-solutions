@@ -248,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/LFDECO/Leetcode-solutions/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/LFDECO/Leetcode-solutions/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/LFDECO/Leetcode-solutions/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/LFDECO/Leetcode-solutions/tree/main/0067-add-binary/) | Medium |
 | [0069-sqrtx](https://github.com/LFDECO/Leetcode-solutions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/LFDECO/Leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/LFDECO/Leetcode-solutions/tree/master/0189-rotate-array) |
@@ -411,6 +412,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/LFDECO/Leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/LFDECO/Leetcode-solutions/tree/master/0058-length-of-last-word) |
 | [0065-valid-number](https://github.com/LFDECO/Leetcode-solutions/tree/master/0065-valid-number) |
+| [0067-add-binary](https://github.com/LFDECO/Leetcode-solutions/tree/main/0067-add-binary/) | Medium |
 | [0076-minimum-window-substring](https://github.com/LFDECO/Leetcode-solutions/tree/main/0076-minimum-window-substring/) | Hard |
 | [0091-decode-ways](https://github.com/LFDECO/Leetcode-solutions/tree/main/0091-decode-ways/) | Medium |
 | [0115-distinct-subsequences](https://github.com/LFDECO/Leetcode-solutions/tree/main/0115-distinct-subsequences/) | Hard |
@@ -535,6 +537,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0029-divide-two-integers](https://github.com/LFDECO/Leetcode-solutions/tree/master/0029-divide-two-integers) |
+| [0067-add-binary](https://github.com/LFDECO/Leetcode-solutions/tree/main/0067-add-binary/) | Medium |
 | [0078-subsets](https://github.com/LFDECO/Leetcode-solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/LFDECO/Leetcode-solutions/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/LFDECO/Leetcode-solutions/tree/master/0136-single-number) |
@@ -560,6 +563,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0043-multiply-strings](https://github.com/LFDECO/Leetcode-solutions/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/LFDECO/Leetcode-solutions/tree/main/0054-spiral-matrix/) | Medium |
+| [0067-add-binary](https://github.com/LFDECO/Leetcode-solutions/tree/main/0067-add-binary/) | Medium |
 | [0412-fizz-buzz](https://github.com/LFDECO/Leetcode-solutions/tree/main/0412-fizz-buzz/) | Easy |
 | [0682-baseball-game](https://github.com/LFDECO/Leetcode-solutions/tree/main/0682-baseball-game/) | Easy |
 | [0867-transpose-matrix](https://github.com/LFDECO/Leetcode-solutions/tree/main/0867-transpose-matrix/) | Easy |
